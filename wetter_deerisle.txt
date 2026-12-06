@@ -1,0 +1,8 @@
+stand;2026-12-06 18:05:11
+bewoelkung;0.252847
+regen;1.07672e-24
+nebel;0.0302586
+schnee;0
+wind;11.3525
+temp;19.2642
+ingame;16:15
